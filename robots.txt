@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prism5labs.com/sitemap.xml
