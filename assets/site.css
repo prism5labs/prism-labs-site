@@ -264,7 +264,7 @@ header .btn{margin-left:8px}
    The Line — three stations on a chrome spine (How)
    ============================================================ */
 .line{position:relative;max-width:880px;margin:0 auto;z-index:1}
-.line::before{content:"";position:absolute;top:12px;bottom:12px;left:clamp(30px,6vw,52px);
+div.line::before{content:"";position:absolute;top:12px;bottom:12px;left:clamp(30px,6vw,52px);
   width:6px;border-radius:3px;background:var(--plate-chrome) center/cover;
   box-shadow:0 1px 3px rgba(0,0,0,.4)}
 .station{display:grid;grid-template-columns:clamp(66px,12vw,110px) 1fr;
