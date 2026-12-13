@@ -607,7 +607,8 @@ form.panel .radio-row input{accent-color:var(--teal)}
    One thing owns each screen, pictures carry it, far fewer taps.
    Floating pill nav, soft cards, more air; teal enamel, cream,
    brass, restrained chrome. No opening video. ===== */
-.ghost,.scroll-cue,.parade-hint{display:none}
+.ghost:not(.btn),.scroll-cue,.parade-hint{display:none}
+.btn.ghost{display:inline-flex;position:static;pointer-events:auto;-webkit-text-stroke:0;user-select:auto;line-height:1.2}
 .btn{border-radius:999px}
 .chapter{padding:clamp(3.5rem,8vw,6.5rem) 0}
 .pillbar{position:sticky;top:12px;z-index:60;padding:0 12px}
