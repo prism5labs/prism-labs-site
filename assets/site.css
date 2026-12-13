@@ -602,3 +602,56 @@ form.panel .radio-row input{accent-color:var(--teal)}
 .spread .portrait.mark-art img{width:62%;aspect-ratio:1;object-fit:contain}
 .spread .portrait.mark-art::after{display:none}
 
+
+/* ===== Dec 13 2026: the new standard — rounded atomic minimalism.
+   One thing owns each screen, pictures carry it, far fewer taps.
+   Floating pill nav, soft cards, more air; teal enamel, cream,
+   brass, restrained chrome. No opening video. ===== */
+.ghost,.scroll-cue,.parade-hint{display:none}
+.btn{border-radius:999px}
+.chapter{padding:clamp(3.5rem,8vw,6.5rem) 0}
+.pillbar{position:sticky;top:12px;z-index:60;padding:0 12px}
+.pillnav{max-width:980px;margin:0 auto;display:flex;align-items:center;gap:4px;
+ padding:8px 10px 8px 16px;border-radius:999px;background:rgba(255,253,246,.92);
+ backdrop-filter:blur(10px);box-shadow:var(--lift);border:1px solid rgba(1,49,62,.12)}
+.pillnav>a{padding:.55rem .85rem;border-radius:999px;text-decoration:none;font-weight:700;color:var(--teal-deep);white-space:nowrap}
+.pillnav>a:hover,.pillnav>a[aria-current]{background:var(--cream-2)}
+.pillnav .brand{margin-right:auto;padding:0;display:flex;gap:9px;align-items:center}
+.pillnav .brand img{width:36px;height:36px}
+.pillnav .btn{color:#fff}
+@media(max-width:700px){.pillnav{gap:0;padding-left:10px}.pillnav .brand b{display:none}
+ .pillnav>a{padding:.5rem .55rem;font-size:.92rem}.pillnav .btn{padding:.5rem .8rem}}
+.hero{padding:clamp(3rem,7vw,6rem) 0}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+.hero h1{font-size:clamp(2.8rem,7vw,5.4rem);margin:.7rem 0 1rem}
+.cta-row{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:1.8rem 0 1rem}
+.cta-row.center{justify-content:center}
+.hero-art{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.hero-art img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:32px;box-shadow:var(--lift-hi)}
+.hero-art img:last-child{margin-top:44px}
+@media(max-width:760px){.hero-grid{grid-template-columns:1fr}.hero-art img{aspect-ratio:1}}
+.center-h{text-align:center;margin:1rem auto 2rem}
+.doors{gap:16px;padding:0 16px;max-width:1180px;margin:0 auto 4rem;min-height:0}
+.door{border-radius:32px;overflow:hidden;min-height:480px;isolation:isolate}
+.switch{text-align:center;max-width:44rem}.switch h2{margin:.6rem 0 .8rem}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:2.5rem}
+.steps>div{background:var(--paper);border-radius:28px;padding:28px;box-shadow:var(--lift)}
+.steps b{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;
+ background:var(--teal);color:var(--cream);font-family:"Patua One",serif;margin-bottom:14px}
+.steps p{color:var(--ink-soft);margin:.3rem 0 0}
+@media(max-width:700px){.steps{grid-template-columns:1fr}}
+/* Faces: portrait cards, not dossiers */
+.spreads{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.spread{display:block;background:var(--paper);border-radius:28px;overflow:hidden;
+ box-shadow:var(--lift);padding:0!important;border:0!important}
+.spread .portrait{border-radius:0;box-shadow:none}
+.spread>div:last-child{padding:20px 22px 24px}
+.spread h3{font-size:1.6rem}
+.app-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;align-items:center}
+.webonly{font-weight:800;color:var(--teal);background:var(--cream-2);padding:.5rem 1rem;border-radius:999px}
+.contract,.gate,.plate,.build-panel{border-radius:28px}
+.ledger-row{background:var(--paper);border-radius:22px;padding:14px 18px;margin-bottom:10px;box-shadow:var(--lift)}
+.ledger{border:0}
+details.qa{background:var(--paper);border-radius:22px;padding:6px 20px;margin-bottom:10px;box-shadow:var(--lift)}
+.footlinks{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;margin:1.4rem 0}
+.footlinks a{font-weight:700;text-decoration:none}
