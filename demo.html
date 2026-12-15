@@ -23,12 +23,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Patua+One&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=20261213">
+<link rel="stylesheet" href="assets/site.css?v=20261214b">
 <style>
   /* ---------- Demo components (page-local, v2 "Atomic Pavilion" tokens) ----------
      The simulation's chat stage exists only on this page, so its parts live
      here — built from the same cream stock, enamel, chrome and type as the
-     shared system in assets/site.css?v=20261213. */
+     shared system in assets/site.css?v=20261214b. */
   .demo-narrow{max-width:880px;margin:0 auto}
   .howdy{display:block;font-size:.5em;color:var(--red);margin-bottom:.5rem}
   .sim-banner{background:var(--cream-2);border:var(--hair);border-radius:14px;
@@ -76,9 +76,10 @@
   .pick:disabled{opacity:.45;cursor:default}
   .pick.picked{background:var(--cream-2);border-color:var(--red);opacity:1}
   .composer{display:flex;gap:10px;padding:16px 22px;border-top:var(--hair);background:rgba(255,255,255,.4)}
-  .composer input{flex:1;min-height:52px;border:1px solid rgba(1,49,62,.25);border-radius:999px;
+  .composer input{flex:1;min-width:0;min-height:52px;border:1px solid rgba(1,49,62,.25);border-radius:999px;
     padding:.7rem 1.1rem;font:inherit;font-size:1rem;color:var(--ink);background:rgba(255,255,255,.75);
     box-shadow:inset 0 2px 6px rgba(1,49,62,.16), inset 0 -1px 0 rgba(255,255,255,.8)}
+  .composer .btn{flex:none;padding:.8rem 1.25rem}
   .composer input:focus{outline:3px solid rgba(42,127,134,.5);outline-offset:1px}
   .composer input:disabled{opacity:.55}
   .composer-hint{padding:0 22px 18px;font-size:.9rem;color:var(--ink-soft);margin:0}

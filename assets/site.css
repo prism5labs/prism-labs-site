@@ -656,3 +656,27 @@ form.panel .radio-row input{accent-color:var(--teal)}
 details.qa{background:var(--paper);border-radius:22px;padding:6px 20px;margin-bottom:10px;box-shadow:var(--lift)}
 .footlinks{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;margin:1.4rem 0}
 .footlinks a{font-weight:700;text-decoration:none}
+
+/* Dec 14 2026: phone buttons wholly on screen. The pill nav's six
+   single-line items need about 440px, so on phones it becomes two calm
+   rows — brand and Free trial, then the four destinations — instead of
+   spilling past the right edge. Nothing is hidden. */
+@media(max-width:600px){
+  .pillnav{flex-wrap:wrap;border-radius:26px;padding:8px 10px;row-gap:2px}
+  .pillnav .brand{order:1;margin-right:auto;min-height:44px}
+  .pillnav .brand b{display:inline}
+  .pillnav .btn{order:2;flex:none}
+  .pillnav::after{content:"";order:2;flex-basis:100%;height:0}
+  .pillnav>a:not(.brand):not(.btn){order:3;flex:1 1 auto;display:flex;align-items:center;
+   justify-content:center;min-height:44px;padding:.5rem .35rem}
+  .btn{max-width:100%;white-space:normal;text-align:center}
+  .toggle{display:flex;width:100%;max-width:100%}
+  .toggle button{flex:1 1 0;min-width:0;padding:.55rem .5rem;white-space:normal}
+  .jobs-toggle{max-width:100%}
+  /* The three-column price table cannot fit a phone; each piece stacks. */
+  table.prices,table.prices tbody,table.prices tr,table.prices td{display:block;width:100%}
+  table.prices tr:first-child{display:none}
+  table.prices tr{padding:.9rem 0;border-bottom:var(--hair)}
+  table.prices td{padding:.18rem 0;border-bottom:0}
+  table.prices td.buy a{display:inline-flex;margin:0 .4rem 0 0}
+}
