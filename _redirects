@@ -1,0 +1,22 @@
+# Consolidate duplicate URL variants onto the canonical URLs (Dec 23, 2026).
+# Every page used to answer 200 at /name, /name.html and /name/ alike.
+/index.html  /  301
+/index       /  301
+/nova        /nova.html  301
+/nova/       /nova.html  301
+/supernova   /supernova.html  301
+/supernova/  /supernova.html  301
+/how         /how.html  301
+/how/        /how.html  301
+/pricing     /pricing.html  301
+/pricing/    /pricing.html  301
+/faq         /faq.html  301
+/faq/        /faq.html  301
+/contact     /contact.html  301
+/contact/    /contact.html  301
+/apps        /apps.html  301
+/apps/       /apps.html  301
+/demo        /demo.html  301
+/demo/       /demo.html  301
+/privacy     /privacy.html  301
+/privacy/    /privacy.html  301
